@@ -1,0 +1,33 @@
+# Amanex Solutions
+
+> Amanex Solutions is a web design, web development and SEO company with offices in Chicago, IL (USA) and Hyderabad (India). It builds websites and mobile apps, and provides SEO, AI search optimization (AEO and GEO) and digital marketing. It also delivers software engineering, cloud, AI and IT services, builds enterprise software, and provides staffing. Clients in the UAE and Saudi Arabia are served through regional partners.
+
+- Website: https://amanexsolutions.com/
+- USA: Chicago, IL. contact@amanexsolutions.com, +1 (945) 358-0974
+- India: Aparna Astute, #C7, 4th Floor, Shaikpet, Jubilee Hills, Hyderabad, Telangana 500008. info@amanexsolutions.com
+
+## Core services
+
+- [Web Design & Development](https://amanexsolutions.com/services/website-development): business websites, portals and online stores built for speed, SEO and conversion
+- [SEO Services](https://amanexsolutions.com/services/seo): local SEO, technical SEO, content and link building
+- [AEO, GEO & AI Search Optimization](https://amanexsolutions.com/services/ai-search-optimization): helping ChatGPT, Perplexity, Gemini and Google AI Overviews understand and cite a business
+- [Digital Marketing](https://amanexsolutions.com/services/digital-marketing): paid search, social media advertising and email campaigns, with analytics
+- [Mobile App Development](https://amanexsolutions.com/services/mobile-app-development): native iOS and Android apps, or cross-platform with React Native and Flutter
+
+## Other services
+
+- [All services](https://amanexsolutions.com/services)
+- [Software Product Engineering](https://amanexsolutions.com/services/product-engineering)
+- [Cloud Migration & Transformation](https://amanexsolutions.com/services/cloud-transformation)
+- [IT Infrastructure Services](https://amanexsolutions.com/services/it-infrastructure-services)
+- [Managed IT Services](https://amanexsolutions.com/services/managed-services)
+- [Cybersecurity](https://amanexsolutions.com/services/cybersecurity)
+- [Data Analytics](https://amanexsolutions.com/services/data-analytics)
+- [AI Transformation](https://amanexsolutions.com/services/ai-transformation)
+- [IT Staffing in the USA](https://amanexsolutions.com/services/us-staffing)
+- [Employer of Record & Payroll, USA & India](https://amanexsolutions.com/services/payroll-eor)
+
+## Company
+
+- [About Amanex Solutions](https://amanexsolutions.com/about)
+- [Contact](https://amanexsolutions.com/contact)
