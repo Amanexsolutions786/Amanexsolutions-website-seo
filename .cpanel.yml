@@ -15,6 +15,7 @@ deployment:
     - /bin/cp -f 404.html $DEPLOYPATH
     - /bin/cp -f logo.png $DEPLOYPATH
     - /bin/cp -f og-image.png $DEPLOYPATH
+    - /bin/cp -f og-image.jpg $DEPLOYPATH
     - /bin/cp -f favicon.ico $DEPLOYPATH
     - /bin/cp -f icon-192.png $DEPLOYPATH
     - /bin/cp -f icon-512.png $DEPLOYPATH
