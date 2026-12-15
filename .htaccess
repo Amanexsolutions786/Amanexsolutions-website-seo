@@ -20,6 +20,7 @@ ErrorDocument 404 /404.html
 
   # Merged service pages -> the page that replaced them
   RewriteRule ^services/flexi-skill-engagement(/.*)?$ https://amanexsolutions.com/services/contract-staffing [R=301,L]
+  RewriteRule ^services/digital-transformation(/.*)?$ https://amanexsolutions.com/services/product-engineering [R=301,L]
   # .../index.html requested directly (THE_REQUEST check avoids looping on our
   # own internal rewrites to index.html)
   RewriteCond %{THE_REQUEST} \s/+index\.html[\s?] [NC]
