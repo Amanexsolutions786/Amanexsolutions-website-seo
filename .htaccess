@@ -11,10 +11,9 @@ ErrorDocument 404 /404.html
   # Leave ACME / AutoSSL validation and other well-known paths alone
   RewriteRule ^\.well-known/ - [L]
 
-  # /404.html requested directly -> real 404 status. The ErrorDocument
-  # subrequest has REDIRECT_STATUS set, so the page itself is still served.
-  RewriteCond %{ENV:REDIRECT_STATUS} ^$
-  RewriteRule ^404\.html$ - [R=404,L]
+  # Do NOT force a 404 status on /404.html itself: tried 2026-12-17, and on
+  # this LiteSpeed server it broke the ErrorDocument (missing pages lost the
+  # custom 404 page, and /404.html returned 500). /404.html is noindex anyway.
 
   # Canonical host: www -> apex
   RewriteCond %{HTTP_HOST} ^www\.amanexsolutions\.com$ [NC]
